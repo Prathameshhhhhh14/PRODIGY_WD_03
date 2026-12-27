@@ -1,0 +1,54 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: linear-gradient(160deg, #22104f, #2860a0);
+  color: #ece9f6;
+}
+
+.game {
+  width: min(100%, 400px);
+  padding: 2rem 1.5rem;
+  border-radius: 20px;
+  background: #17112e;
+  text-align: center;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+}
+
+button {
+  border: 0;
+  font: inherit;
+  color: inherit;
+  background: #322760;
+  cursor: pointer;
+  transition: filter 0.2s, background 0.2s;
+}
+button:hover { filter: brightness(1.2); }
+
+.modes { display: flex; gap: 0.5rem; margin: 1.25rem 0; }
+.mode { flex: 1; padding: 0.6rem; border-radius: 999px; font-weight: 600; }
+.mode.selected { background: #f2c14e; color: #1b1330; }
+
+.status { margin-bottom: 1rem; font-size: 1.1rem; }
+
+.board { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.6rem; }
+
+.cell {
+  aspect-ratio: 1;
+  min-width: 0;
+  border-radius: 12px;
+  font-size: clamp(2.5rem, 14vw, 4rem);
+  font-weight: 800;
+  line-height: 1;
+}
+
+.restart { margin-top: 1.5rem; padding: 0.75rem 2rem; border-radius: 999px; font-weight: 700; }
+
+.cell.x { color: #f2c14e; }
+.cell.o { color: #6fd3ff; }
+.cell.win { background: #5a43a8; }
